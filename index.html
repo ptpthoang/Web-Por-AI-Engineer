@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Prompt Engineer - Hoàng Phạm</title>
+    <link rel="stylesheet" href="style.css?v=6" />
+    <meta name="color-scheme" content="light dark" />
+</head>
+
+<body>
+    <div class="bg-orbs" aria-hidden="true">
+        <span class="orb orb-a"></span>
+        <span class="orb orb-b"></span>
+        <span class="orb orb-c"></span>
+    </div>
+
+    <header class="topbar reveal" data-delay="0">
+        <div class="container row between center">
+            <div class="brand">
+                <strong>Hoàng Phạm</strong>
+                <span class="muted">Prompt Engineer</span>
+            </div>
+            <div class="actions row gap-sm">
+                <button id="themeToggle" class="btn btn-ghost themefx" aria-pressed="false"
+                    aria-label="Toggle dark/light">
+                    <span class="btn-icon" aria-hidden>🌗</span>
+                    <span class="btn-label">Toggle</span>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero card reveal" data-delay="60">
+            <h1 class="reveal-up" data-delay="90">Prompt Engineer</h1>
+            <p class="summary reveal-up" data-delay="120">
+                Design workflows with Copilot/Cursor to reduce time-to-task and improve code quality
+                A/B prompt, self-critique.
+            </p>
+            <div class="contacts row wrap gap-sm reveal-up" data-delay="150">
+                <a href="mailto:ptpthoang@gmail.com" class="link">Email</a>
+                <a href="https://www.linkedin.com/in/hoangpham22/" target="_blank" rel="noreferrer"
+                    class="link">LinkedIn</a>
+<a href="CV/PHAM-VAN-HOANG-CV.pdf" download="HoangPham_CV.pdf" class="link">CV</a>
+
+                </div>
+        </section>
+
+        <section class="metrics grid-4 reveal" data-delay="120">
+            <div class="metric card lift">
+                <strong class="counter" data-count="-30" data-suffix="%">0</strong>
+                <span class="muted">Time-to-task</span>
+            </div>
+            <div class="metric card lift">
+                <strong class="counter" data-count="20" data-prefix="+" data-suffix="%">0</strong>
+                <span class="muted">PR first-pass</span>
+            </div>
+            <div class="metric card lift">
+                <strong class="counter" data-count="0">0</strong>
+                <span class="muted">Lint errors</span>
+            </div>
+            <div class="metric card lift">
+                <strong class="counter" data-count="22" data-prefix="+" data-suffix="%">0</strong>
+                <span class="muted">Test coverage</span>
+            </div>
+        </section>
+
+        <section class="skills grid-3 reveal" data-delay="180">
+            <div class="card lift">
+                <h2>Core Stack</h2>
+                <div class="row wrap gap-xs chips-flow">
+                    <span class="pill">Java</span><span class="pill">React</span>
+                    <span class="pill">Nodejs</span><span class="pill">Python</span><span
+                        class="pill">C++</span>
+                    <span class="pill">JavaScript</span>
+                    <span class="pill">PHP</span>
+                    <span class="pill">HTML/CSS</span>
+                </div>
+            </div>
+            <div class="card lift">
+                <h2>AI Tools</h2>
+                <div class="row wrap gap-xs chips-flow">
+                    <span class="pill">GitHub Copilot</span><span class="pill">Cursor</span><span
+                        class="pill">ChatGPT</span><span class="pill">n8n</span><span class="pill">Locab</span><span class="pill">Stable Diffusion</span>
+                </div>
+            </div>
+            <div class="card lift">
+                <h2>QA &amp; Tooling</h2>
+                <div class="row wrap gap-xs chips-flow">
+                    <span class="pill">Postman</span><span class="pill">Docker</span><span class="pill">GitHub Actions</span>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="case-studies reveal" data-delay="120">
+            <div class="row between center mb-sm">
+                <h2 class="reveal-up" data-delay="140">Case Studies</h2>
+                <p class="muted reveal-up" data-delay="160">Each case includes 4 images — Before → Task → Prompt → After.</p>
+            </div>
+
+            <div class="grid-2">
+                <!-- Case 1 -->
+                <article class="case card lift" data-viewer>
+                    <h3>Tag Slug Duplication Check (NestJS + Prisma)</h3>
+                    <p class="muted">Task: Prevent duplicate tag names and slugs on create.</p>
+                    <div class="row wrap gap-xs mb-sm">
+                        <span class="badge">-35% time-to-task</span>
+                        <span class="badge">8 tests pass</span>
+                        <span class="badge">coverage +22%</span>
+                    </div>
+
+                    <div class="viewer" tabindex="0" aria-label="Project Tags viewer">
+                        <div class="count-badge" data-count>1/4</div>
+                        <button class="zoom" data-zoom aria-label="Phóng to ảnh">🔍</button>
+
+                        <figure class="active fade-swap" data-step>
+                            <img src="images/before1.png" alt="Before" />
+                            <figcaption><span class="label">Before</span>
+                                <span class="caption">duplicate slug</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/task1.png" alt="Task" />
+                            <figcaption><span class="label">Task</span>
+                                <span class="caption">Detect duplicate slugs before creating new entries.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/prompt1.png" alt="Prompt" />
+                            <figcaption><span class="label">Prompt</span>
+                                <span class="caption">Copilot.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/after1.png" alt="After" />
+                            <figcaption><span class="label">After</span>
+                                <span class="caption">all duplicates are blocked.</span>
+                            </figcaption>
+                        </figure>
+
+                        <button class="nav left" data-prev aria-label="Ảnh trước">◀</button>
+                        <button class="nav right" data-next aria-label="Ảnh sau">▶</button>
+                    </div>
+
+                    <div class="thumbs" aria-label="Chọn bước">
+                        <button class="active" data-dot aria-label="Before" title="Before"></button>
+                        <button data-dot aria-label="Task" title="Task"></button>
+                        <button data-dot aria-label="Prompt" title="Prompt"></button>
+                        <button data-dot aria-label="After" title="After"></button>
+                    </div>
+                </article>
+
+                <!-- Case 2 -->
+                <article class="case card lift" data-viewer>
+                    <h3>AuthService Test Coverage Improvement (Jest + Mocks)</h3>
+                    <p class="muted">Increase test coverage and add meaningful unit/e2e tests for AuthService.</p>
+                    <div class="row wrap gap-xs mb-sm">
+                        <span class="badge">+22% coverage</span>
+                        <span class="badge">-35% time-to-task</span>
+                    </div>
+
+                    <div class="viewer" tabindex="0" aria-label="Testing Booster viewer">
+                        <div class="count-badge" data-count>1/4</div>
+                        <button class="zoom" data-zoom aria-label="Phóng to ảnh">🔍</button>
+
+                        <figure class="active fade-swap" data-step>
+                            <img src="images/before2.png" alt="Before" />
+                            <figcaption><span class="label">Before</span>
+                                <span class="caption">Empty test without logic.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/task2.png" alt="Task" />
+                            <figcaption><span class="label">Task</span>
+                                <span class="caption">Increase coverage for AuthService.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/prompt2.png" alt="Prompt" />
+                            <figcaption><span class="label">Prompt</span>
+                                <span class="caption">Copilot.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/after2.png" alt="After" />
+                            <figcaption><span class="label">After</span>
+                                <span class="caption">After</span>
+                            </figcaption>
+                        </figure>
+
+                        <button class="nav left" data-prev aria-label="Ảnh trước">◀</button>
+                        <button class="nav right" data-next aria-label="Ảnh sau">▶</button>
+                    </div>
+
+                    <div class="thumbs" aria-label="Chọn bước">
+                        <button class="active" data-dot aria-label="Before" title="Before"></button>
+                        <button data-dot aria-label="Task" title="Task"></button>
+                        <button data-dot aria-label="Prompt" title="Prompt"></button>
+                        <button data-dot aria-label="After" title="After"></button>
+                    </div>
+                </article>
+
+                <!-- Case 3 -->
+                <article class="case card lift" data-viewer>
+                    <h3>Optimize Prisma Query Performance (Select + Pagination)</h3>
+                    <p class="muted">Reduce query time by removing heavy includes and using pagination.</p>
+                    <div class="row wrap gap-xs mb-sm">
+                        <span class="badge">-90% query time</span>
+                        <span class="badge">~250 ms</span>
+                    </div>
+
+                    <div class="viewer" tabindex="0" aria-label="Case 3 viewer">
+                        <div class="count-badge" data-count>1/4</div>
+                        <button class="zoom" data-zoom aria-label="Zoom">🔍</button>
+
+                        <figure class="active fade-swap" data-step>
+                            <img src="images/before3.png" alt="Before" />
+                            <figcaption><span class="label">Before</span>
+                                <span class="caption">Too many joins → slow query (2.5s).</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/task3.png" alt="Task" />
+                            <figcaption><span class="label">Task</span>
+                                <span class="caption">Reduce query time.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/prompt3.png" alt="Prompt" />
+                            <figcaption><span class="label">Prompt</span>
+                                <span class="caption">"Optimize Prisma query with select + pagination."</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/after3.png" alt="After" />
+                            <figcaption><span class="label">After</span>
+                                <span class="caption">Query reduced to 250 ms (≈ 90% faster).</span>
+                            </figcaption>
+                        </figure>
+
+                        <button class="nav left" data-prev aria-label="Prev">◀</button>
+                        <button class="nav right" data-next aria-label="Next">▶</button>
+                    </div>
+
+                    <div class="thumbs" aria-label="Chọn bước">
+                        <button class="active" data-dot aria-label="Before" title="Before"></button>
+                        <button data-dot aria-label="Task" title="Task"></button>
+                        <button data-dot aria-label="Prompt" title="Prompt"></button>
+                        <button data-dot aria-label="After" title="After"></button>
+                    </div>
+                </article>
+
+                <!-- Case 4 -->
+                <article class="case card lift" data-viewer>
+                    <h3>Handle API Errors Gracefully (Axios + Toast UI)</h3>
+                    <p class="muted">Add try/catch and user-friendly error messages for API requests.</p>
+                    <div class="row wrap gap-xs mb-sm">
+                        <span class="badge">0 crash</span>
+                        <span class="badge">error toast added</span>
+                    </div>
+
+                    <div class="viewer" tabindex="0" aria-label="Case 4 viewer">
+                        <div class="count-badge" data-count>1/4</div>
+                        <button class="zoom" data-zoom aria-label="Zoom">🔍</button>
+
+                        <figure class="active fade-swap" data-step>
+                            <img src="images/before4.png" alt="Before" />
+                            <figcaption><span class="label">Before</span>
+                                <span class="caption">App crashes on 500 error.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/task4.png" alt="Task" />
+                            <figcaption><span class="label">Task</span>
+                                <span class="caption">Add API error handling.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/prompt4.png" alt="Prompt" />
+                            <figcaption><span class="label">Prompt</span>
+                                <span class="caption">Add try/catch and user-friendly error toast to API call.
+                                    </span>
+                            </figcaption>
+                        </figure>
+                        <figure class="fade-swap" data-step>
+                            <img src="images/after4.png" alt="After" />
+                            <figcaption><span class="label">After</span>
+                                <span class="caption"></span>
+                            </figcaption>
+                        </figure>
+
+                        <button class="nav left" data-prev aria-label="Prev">◀</button>
+                        <button class="nav right" data-next aria-label="Next">▶</button>
+                    </div>
+
+                    <div class="thumbs" aria-label="Chọn bước">
+                        <button class="active" data-dot aria-label="Before" title="Before"></button>
+                        <button data-dot aria-label="Task" title="Task"></button>
+                        <button data-dot aria-label="Prompt" title="Prompt"></button>
+                        <button data-dot aria-label="After" title="After"></button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+        <p class="muted center" style="margin-top: var(--space-4); font-style: italic;">
+  …and several more prompt-driven automation and code-generation projects not shown here.
+</p>
+
+
+        <footer class="footer muted center reveal" data-delay="200">
+            © 2025 Hoàng Phạm — AI-assisted coding portfolio.
+        </footer>
+    </main>
+
+    <div id="lightbox" hidden>
+        <div class="lb-backdrop" data-lb-close></div>
+        <figure class="lb-stage" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+            <img id="lb-img" alt="Preview" />
+            <figcaption id="lb-cap"></figcaption>
+            <button class="lb-nav lb-left" data-lb-prev aria-label="Ảnh trước">◀</button>
+            <button class="lb-nav lb-right" data-lb-next aria-label="Ảnh sau">▶</button>
+            <button class="lb-close" data-lb-close aria-label="Đóng">✕</button>
+        </figure>
+    </div>
+
+    <!-- JS: theme toggle, scroll-reveal, counter, viewer + lightbox -->
+    <script>
+        (function () {
+            /* THEME */
+            const ROOT = document.documentElement, KEY = 'pe-theme';
+            const apply = m => ROOT.setAttribute('data-theme', m);
+            const pref = () => {
+                const s = localStorage.getItem(KEY); if (s === 'dark' || s === 'light') return s;
+                return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            };
+            const toggle = () => {
+                const n = ROOT.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                localStorage.setItem(KEY, n); apply(n); syncBtn();
+            };
+            const syncBtn = () => {
+                const b = document.getElementById('themeToggle');
+                if (!b) return; const d = ROOT.getAttribute('data-theme') === 'dark';
+                b.setAttribute('aria-pressed', String(d));
+                const l = b.querySelector('.btn-label'); if (l) l.textContent = d ? 'Light' : 'Dark';
+            };
+            apply('dark'); syncBtn(); const tb = document.getElementById('themeToggle');
+            if (tb) tb.addEventListener('click', (ev) => {
+                // hiệu ứng xoay + ripple
+                tb.classList.add('spin', 'pulse');
+                setTimeout(() => tb.classList.remove('spin', 'pulse'), 650);
+                toggle();
+            });
+            document.addEventListener('keydown', e => { if (e.key.toLowerCase() === 't') toggle(); });
+
+            /* REVEAL */
+            const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const reveals = document.querySelectorAll('.reveal, .reveal-up');
+            if (!reduced && 'IntersectionObserver' in window) {
+                const io = new IntersectionObserver(es => {
+                    es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+                }, { rootMargin: '0px 0px -10% 0px', threshold: .1 });
+                reveals.forEach(el => io.observe(el));
+            } else reveals.forEach(el => el.classList.add('in'));
+
+            /* COUNTER */
+            function countUp(el) {
+                const target = Number(el.getAttribute('data-count') || 0);
+                const pf = el.getAttribute('data-prefix') || '', sf = el.getAttribute('data-suffix') || '';
+                const start = 0, dur = 900, t0 = performance.now();
+                function tick(t) {
+                    const p = Math.min(1, (t - t0) / dur), val = Math.round(start + (target - start) * p);
+                    el.textContent = `${pf}${val}${sf}`; if (p < 1) requestAnimationFrame(tick);
+                }
+                requestAnimationFrame(tick);
+            }
+            document.querySelectorAll('.counter').forEach(c => {
+                const sec = c.closest('.reveal,section');
+                if (sec && 'IntersectionObserver' in window) {
+                    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { countUp(c); io.disconnect(); } });
+                    io.observe(sec);
+                } else countUp(c);
+            });
+
+            /* VIEWER + LIGHTBOX */
+            const diagnostics = [];
+            const lb = document.getElementById('lightbox');
+            const lbImg = document.getElementById('lb-img');
+            const lbCap = document.getElementById('lb-cap');
+            let activeWrap = null, activeIdx = 0;
+
+            function openLB(wrap, idx) {
+                activeWrap = wrap; activeIdx = idx;
+                const fig = activeWrap.querySelectorAll('[data-step]')[activeIdx];
+                const img = fig.querySelector('img');
+                const cap = fig.querySelector('.caption');
+                lbImg.src = img.getAttribute('src');
+                lbCap.textContent = cap ? cap.textContent : '';
+                lb.hidden = false;
+            }
+            function closeLB() { lb.hidden = true; activeWrap = null; }
+            function moveLB(d) {
+                if (!activeWrap) return;
+                const steps = activeWrap.querySelectorAll('[data-step]');
+                activeIdx = (activeIdx + d + steps.length) % steps.length;
+                openLB(activeWrap, activeIdx);
+            }
+            document.querySelectorAll('[data-lb-prev]').forEach(b => b.addEventListener('click', () => moveLB(-1)));
+            document.querySelectorAll('[data-lb-next]').forEach(b => b.addEventListener('click', () => moveLB(1)));
+            document.querySelectorAll('[data-lb-close]').forEach(b => b.addEventListener('click', closeLB));
+            lb.addEventListener('click', e => { if (e.target.matches('.lb-backdrop')) closeLB(); });
+            document.addEventListener('keydown', e => {
+                if (lb.hidden) return;
+                if (e.key === 'Escape') closeLB();
+                if (e.key === 'ArrowLeft') moveLB(-1);
+                if (e.key === 'ArrowRight') moveLB(1);
+            });
+
+            const viewers = document.querySelectorAll('[data-viewer]');
+            if (!viewers.length) diagnostics.push('Không tìm thấy viewer nào.');
+            viewers.forEach((wrap, idx) => {
+                const steps = wrap.querySelectorAll('[data-step]');
+                const dots = wrap.querySelectorAll('[data-dot]');
+                const prev = wrap.querySelector('[data-prev]');
+                const next = wrap.querySelector('[data-next]');
+                const countEl = wrap.querySelector('[data-count]');
+                const zoomBtn = wrap.querySelector('[data-zoom]');
+
+                if (steps.length !== 4) diagnostics.push(`Viewer #${idx + 1}: cần đúng 4 ảnh (hiện tại ${steps.length}).`);
+                steps.forEach((s, i) => {
+                    const img = s.querySelector('img');
+                    if (!img || !img.getAttribute('src')) diagnostics.push(`Viewer #${idx + 1}: steps[${i}] thiếu src.`);
+                });
+                if (!prev || !next) diagnostics.push(`Viewer #${idx + 1}: thiếu nút prev/next.`);
+                if (dots.length !== steps.length) diagnostics.push(`Viewer #${idx + 1}: dots (${dots.length}) != steps (${steps.length}).`);
+
+                let at = 0, timer = null, DELAY = 3500;
+                function updateCount() { if (countEl) countEl.textContent = (at + 1) + '/' + steps.length; }
+                function render() {
+                    steps.forEach((f, i) => f.classList.toggle('active', i === at));
+                    dots.forEach((d, i) => d.classList.toggle('active', i === at));
+                    updateCount();
+                }
+                function go(d) { at = (at + d + steps.length) % steps.length; render(); }
+                function play() { if (timer || reduced) return; timer = setInterval(() => go(1), DELAY); }
+                function stop() { if (timer) { clearInterval(timer); timer = null; } }
+
+                prev && prev.addEventListener('click', () => { stop(); go(-1); });
+                next && next.addEventListener('click', () => { stop(); go(1); });
+                dots.forEach((d, i) => d.addEventListener('click', () => { stop(); at = i; render(); }));
+
+                const stage = wrap.querySelector('.viewer');
+                stage.addEventListener('mouseenter', stop);
+                stage.addEventListener('mouseleave', play);
+                stage.addEventListener('keydown', e => {
+                    if (e.key === 'ArrowLeft') { stop(); go(-1); }
+                    if (e.key === 'ArrowRight') { stop(); go(1); }
+                });
+                if (zoomBtn) {
+                    zoomBtn.addEventListener('click', () => {
+                        const arr = Array.from(steps);
+                        const idx = arr.findIndex(f => f.classList.contains('active'));
+                        openLB(wrap, Math.max(0, idx));
+                    });
+                }
+
+                render(); play();
+            });
+
+            if (diagnostics.length) {
+                console.warn('Diagnostics:', diagnostics);
+                const box = document.createElement('aside'); box.id = 'diagnostics';
+                box.innerHTML = `<strong>Diagnostics</strong><ul>${diagnostics.map(x => `<li>${x}</li>`).join('')}</ul>`;
+                document.body.appendChild(box);
+            }
+        })();
+    </script>
+</body>
+
+</html>
